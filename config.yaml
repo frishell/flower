@@ -1,0 +1,9 @@
+# Flower Detection System Configuration
+
+paths:
+  dataset: "dataset"
+  model: "models/flower_detection_model.h5"
+
+training:
+  epochs: 50
+  batch_size: 32
